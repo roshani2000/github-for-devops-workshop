@@ -1,0 +1,31 @@
+  pwd
+    2  ls
+    3  git config --global user.email "roshanithawari21@gmail.com"
+    4  git config --global user.name "roshani"
+    5  git config --list
+    7  git init
+    8  git status
+   11  cd Documents/
+   12  ls
+   13  cd github-for-devops-workshop/
+   14  ls
+   15  ls -a
+   16  cat .git/
+   17  ls .git/
+   18  git status
+   19  clear
+   20  git status
+   21  git add Testing.py
+   22  git status
+   23  git rm --cached Testing.py
+   24  git status
+   25  git add .
+   26  git status
+   27  git commit -m "Added some changes"
+   28  rm Testing.py
+   29  ls
+   31  git status
+   32  git restore Testing.py
+   33  git status
+   34  ls
+   35  history
